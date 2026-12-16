@@ -1,0 +1,36 @@
+<div class="sectionhead">
+    <div>
+        <h1 data-ar="الامتحانات">Exams</h1>
+        <span class="muted" data-ar="نظّم وأدر مساحة دراستك.">Manage and organize your workspace.</span>
+    </div>
+    <button class="button" data-add="exams" data-ar="＋ إضافة جديد">＋ Add new</button>
+</div>
+
+<div class="toolbar">
+    <input id="search" placeholder="Search..." />
+    <select id="filter"><option value="" data-ar="الكل">All</option></select>
+    <select id="sort">
+        <option value="default" data-ar="افتراضي">Default</option>
+        <option value="name" data-ar="الاسم">Name</option>
+        <option value="date" data-ar="التاريخ">Date</option>
+    </select>
+</div>
+
+<div id="results"></div>
+
+<!-- شكل الكارت الواحد -->
+<template id="card">
+    <article class="item">
+        <small data-f="subject"></small>
+        <h3 data-f="title"></h3>
+        <p><span data-f="when"></span><br /><span data-f="where"></span></p>
+        <small><span data-f="days"></span> <span data-ar="يوم للامتحان">days until exam</span></small>
+        <div class="progress"><span></span></div>
+        <small data-f="percent"></small>
+        <p class="muted" data-f="description"></p>
+        <div class="actions">
+            <button data-edit data-ar="تعديل">Edit</button>
+            <button class="danger" data-delete data-ar="حذف">Delete</button>
+        </div>
+    </article>
+</template>

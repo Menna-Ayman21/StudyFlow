@@ -1,0 +1,122 @@
+[
+  {
+    "id": "e1",
+    "title": "Final exam",
+    "subject_id": "algo",
+    "date": "2026-12-22",
+    "time": "10:00",
+    "location": "Hall 3",
+    "kind": "Final",
+    "readiness": "60"
+  },
+  {
+    "id": "e2",
+    "title": "Database Systems Final",
+    "subject_id": "db",
+    "date": "2026-12-24",
+    "time": "09:00",
+    "location": "Hall 1",
+    "kind": "Final",
+    "readiness": "85"
+  },
+  {
+    "id": "e3",
+    "title": "Web Development Practical",
+    "subject_id": "web",
+    "date": "2026-12-19",
+    "time": "11:00",
+    "location": "Lab 2",
+    "kind": "Practical",
+    "readiness": "90"
+  },
+  {
+    "id": "e4",
+    "title": "Operating Systems Final",
+    "subject_id": "os",
+    "date": "2026-12-27",
+    "time": "12:00",
+    "location": "Hall 4",
+    "kind": "Final",
+    "readiness": "45"
+  },
+  {
+    "id": "e5",
+    "title": "Computer Networks Quiz",
+    "subject_id": "net",
+    "date": "2026-12-17",
+    "time": "10:30",
+    "location": "Room 205",
+    "kind": "Quiz",
+    "readiness": "75"
+  },
+  {
+    "id": "e6",
+    "title": "Software Engineering Final",
+    "subject_id": "se",
+    "date": "2026-12-29",
+    "time": "09:00",
+    "location": "Hall 2",
+    "kind": "Final",
+    "readiness": "35"
+  },
+  {
+    "id": "e7",
+    "title": "Algorithms Practical",
+    "subject_id": "algo",
+    "date": "2026-12-18",
+    "time": "13:00",
+    "location": "Lab 1",
+    "kind": "Practical",
+    "readiness": "95"
+  },
+  {
+    "id": "e8",
+    "title": "Database SQL Assessment",
+    "subject_id": "db",
+    "date": "2026-12-20",
+    "time": "11:30",
+    "location": "Lab 3",
+    "kind": "Practical",
+    "readiness": "100"
+  },
+  {
+    "id": "e9",
+    "title": "Web Development Final",
+    "subject_id": "web",
+    "date": "2027-01-03",
+    "time": "10:00",
+    "location": "Hall 5",
+    "kind": "Final",
+    "readiness": "55"
+  },
+  {
+    "id": "e10",
+    "title": "Operating Systems Quiz",
+    "subject_id": "os",
+    "date": "2026-12-16",
+    "time": "12:30",
+    "location": "Room 102",
+    "kind": "Quiz",
+    "readiness": "80"
+  },
+  {
+    "id": "e11",
+    "title": "Computer Networks Final",
+    "subject_id": "net",
+    "date": "2027-01-05",
+    "time": "09:00",
+    "location": "Hall 3",
+    "kind": "Final",
+    "readiness": "20"
+  },
+  {
+    "id": "e12",
+    "title": "Software Engineering Presentation",
+    "subject_id": "se",
+    "date": "2026-12-21",
+    "time": "14:00",
+    "location": "Room 301",
+    "kind": "Presentation",
+    "readiness": "70"
+  }
+]

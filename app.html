@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="en">
+    <head>
+        <meta charset="utf-8" />
+        <meta name="viewport" content="width=device-width,initial-scale=1" />
+        <title>StudyFlow | Planner</title>
+        <link rel="stylesheet" href="css/base.css" />
+        <link rel="stylesheet" href="css/layout.css" />
+        <link rel="stylesheet" href="css/components.css" />
+        <link rel="stylesheet" href="css/dashboard.css" />
+        <link rel="stylesheet" href="css/tasks.css" />
+        <link rel="stylesheet" href="css/calendar.css" />
+        <link rel="stylesheet" href="css/focus.css" />
+    </head>
+    <body>
+        <aside id="sidebar">
+            <a class="brand" href="index.html">◈ StudyFlow</a><small>WORKSPACE</small>
+            <nav id="navigation"></nav>
+            <div class="sidefoot">Organize. Focus. Achieve.</div>
+        </aside>
+        <main class="workspace">
+            <header>
+                <button id="menu" aria-label="Menu">☰</button
+                ><span id="crumb">Workspace / Dashboard</span>
+                <div class="header-actions">
+                    <button id="theme" aria-label="Theme">◐</button
+                    ><button id="language">عربي</button><button id="logout">Log out</button><span class="avatar">S</span>
+                </div>
+            </header>
+            <section id="view" aria-live="polite"></section>
+        </main>
+        <dialog id="modal">
+            <form id="editor">
+                <div class="sectionhead">
+                    <h2 id="modalTitle"></h2>
+                    <button type="button" id="close">×</button>
+                </div>
+                <div id="fields"></div>
+                <div class="actions">
+                    <button type="button" id="cancel">Cancel</button
+                    ><button class="button" type="submit" id="save">Save</button>
+                </div>
+            </form>
+        </dialog>
+        <div id="toast" role="status"></div>
+        <script src="js/core.js"></script>
+        <script src="js/collection.js"></script>
+        <script src="js/editor.js"></script>
+        <script src="js/pages/dashboard.js"></script>
+        <script src="js/pages/subjects.js"></script>
+        <script src="js/pages/tasks.js"></script>
+        <script src="js/pages/exams.js"></script>
+        <script src="js/pages/calendar.js"></script>
+        <script src="js/pages/notes.js"></script>
+        <script src="js/pages/focus.js"></script>
+        <script src="js/pages/settings.js"></script>
+    </body>
+</html>

@@ -1,0 +1,66 @@
+.landing nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 14px 14px 14px 28px;
+    margin: 20px 5% 0;
+    background: var(--card);
+    backdrop-filter: blur(20px);
+    border: 1px solid var(--line);
+    border-radius: 999px;
+    font-family: var(--serif);
+    font-size: 26px;
+}
+.hero {
+    padding: 90px 6% 60px;
+    max-width: 1200px;
+    margin: 24px auto;
+    border: 1px solid var(--line);
+    border-radius: 44px;
+    background:
+        linear-gradient(90deg, #f3ece2f2 30%, #f3ece200),
+        url(../img/study.jpg) center/cover;
+    box-shadow: var(--shadow);
+}
+.hero h1 {
+    font-family: var(--serif);
+    font-weight: 400;
+    font-size: clamp(48px, 7vw, 90px);
+    line-height: 1;
+    margin: 24px 0;
+}
+.hero em {
+    color: var(--accent);
+    font-style: normal;
+}
+.hero p {
+    max-width: 580px;
+    margin: 0 0 25px;
+    color: var(--muted);
+    font-size: 19px;
+}
+.features {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 16px;
+    margin-top: 60px;
+    text-align: start;
+}
+.features article {
+    font-size: 18px;
+}
+.features article:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 20px 44px #5b4a3a40;
+}
+@media (max-width: 550px) {
+    .features {
+        grid-template-columns: 1fr;
+    }
+}
+.landing nav span {
+    display: flex;
+    align-items: center;
+    gap: 18px;
+    font-size: 16px;
+}

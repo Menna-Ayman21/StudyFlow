@@ -1,0 +1,272 @@
+[
+  {
+    "id": "t1",
+    "title": "Build CRUD project",
+    "subject_id": "web",
+    "description": "Implement JSON storage",
+    "due_date": "2026-12-17",
+    "priority": "high",
+    "status": "in_progress"
+  },
+  {
+    "id": "t2",
+    "title": "Review sorting algorithms",
+    "subject_id": "algo",
+    "description": "Practice examples",
+    "due_date": "2026-12-15",
+    "priority": "medium",
+    "status": "todo"
+  },
+  {
+    "id": "t3",
+    "title": "Design homepage",
+    "subject_id": "web",
+    "description": "Create wireframe",
+    "due_date": "2026-12-14",
+    "priority": "low",
+    "status": "completed"
+  },
+  {
+    "id": "t4",
+    "title": "Practice SQL queries",
+    "subject_id": "db",
+    "description": "Solve 20 SQL exercises covering SELECT, JOIN and GROUP BY.",
+    "due_date": "2026-12-18",
+    "priority": "high",
+    "status": "in_progress"
+  },
+  {
+    "id": "t5",
+    "title": "Study CPU scheduling",
+    "subject_id": "os",
+    "description": "Review FCFS, SJF and Round Robin scheduling algorithms.",
+    "due_date": "2026-12-20",
+    "priority": "medium",
+    "status": "todo"
+  },
+  {
+    "id": "t6",
+    "title": "Review OSI model",
+    "subject_id": "net",
+    "description": "Study the seven OSI layers and their main functions.",
+    "due_date": "2026-12-16",
+    "priority": "high",
+    "status": "in_progress"
+  },
+  {
+    "id": "t7",
+    "title": "Create UML diagrams",
+    "subject_id": "se",
+    "description": "Prepare use case, class and sequence diagrams for the project.",
+    "due_date": "2026-12-21",
+    "priority": "high",
+    "status": "todo"
+  },
+  {
+    "id": "t8",
+    "title": "Implement responsive layout",
+    "subject_id": "web",
+    "description": "Optimize the website for mobile, tablet and desktop screens.",
+    "due_date": "2026-12-19",
+    "priority": "medium",
+    "status": "in_progress"
+  },
+  {
+    "id": "t9",
+    "title": "Solve Big O exercises",
+    "subject_id": "algo",
+    "description": "Analyze the time complexity of different algorithms.",
+    "due_date": "2026-12-12",
+    "priority": "medium",
+    "status": "completed"
+  },
+  {
+    "id": "t10",
+    "title": "Design database schema",
+    "subject_id": "db",
+    "description": "Create an ER diagram for a university management system.",
+    "due_date": "2026-12-13",
+    "priority": "high",
+    "status": "completed"
+  },
+  {
+    "id": "t11",
+    "title": "Review memory management",
+    "subject_id": "os",
+    "description": "Study paging, segmentation and virtual memory concepts.",
+    "due_date": "2026-12-23",
+    "priority": "high",
+    "status": "todo"
+  },
+  {
+    "id": "t12",
+    "title": "Configure network topology",
+    "subject_id": "net",
+    "description": "Build a simple LAN topology using Cisco Packet Tracer.",
+    "due_date": "2026-12-14",
+    "priority": "medium",
+    "status": "completed"
+  },
+  {
+    "id": "t13",
+    "title": "Write project requirements",
+    "subject_id": "se",
+    "description": "Document functional and non-functional requirements.",
+    "due_date": "2026-12-11",
+    "priority": "high",
+    "status": "completed"
+  },
+  {
+    "id": "t14",
+    "title": "Implement form validation",
+    "subject_id": "web",
+    "description": "Add client-side and server-side validation to all forms.",
+    "due_date": "2026-12-18",
+    "priority": "high",
+    "status": "todo"
+  },
+  {
+    "id": "t15",
+    "title": "Practice graph traversal",
+    "subject_id": "algo",
+    "description": "Implement BFS and DFS and solve graph traversal problems.",
+    "due_date": "2026-12-19",
+    "priority": "high",
+    "status": "in_progress"
+  },
+  {
+    "id": "t16",
+    "title": "Study database normalization",
+    "subject_id": "db",
+    "description": "Practice converting database tables into 1NF, 2NF and 3NF.",
+    "due_date": "2026-12-22",
+    "priority": "medium",
+    "status": "todo"
+  },
+  {
+    "id": "t17",
+    "title": "Solve deadlock problems",
+    "subject_id": "os",
+    "description": "Review deadlock conditions and practice Banker's algorithm.",
+    "due_date": "2026-12-21",
+    "priority": "high",
+    "status": "in_progress"
+  },
+  {
+    "id": "t18",
+    "title": "Practice IP subnetting",
+    "subject_id": "net",
+    "description": "Solve subnet mask, network address and host range exercises.",
+    "due_date": "2026-12-20",
+    "priority": "high",
+    "status": "todo"
+  },
+  {
+    "id": "t19",
+    "title": "Prepare sprint backlog",
+    "subject_id": "se",
+    "description": "Break project requirements into user stories and sprint tasks.",
+    "due_date": "2026-12-16",
+    "priority": "medium",
+    "status": "in_progress"
+  },
+  {
+    "id": "t20",
+    "title": "Review JavaScript DOM",
+    "subject_id": "web",
+    "description": "Practice DOM manipulation, event listeners and dynamic elements.",
+    "due_date": "2026-12-10",
+    "priority": "low",
+    "status": "completed"
+  },
+  {
+    "id": "t21",
+    "title": "Study dynamic programming",
+    "subject_id": "algo",
+    "description": "Solve Fibonacci, Knapsack and Longest Common Subsequence problems.",
+    "due_date": "2026-12-21",
+    "priority": "high",
+    "status": "todo"
+  },
+  {
+    "id": "t22",
+    "title": "Review database transactions",
+    "subject_id": "db",
+    "description": "Understand ACID properties, COMMIT and ROLLBACK operations.",
+    "due_date": "2026-12-23",
+    "priority": "medium",
+    "status": "todo"
+  },
+  {
+    "id": "t23",
+    "title": "Complete Linux commands lab",
+    "subject_id": "os",
+    "description": "Practice basic Linux commands, file permissions and process management.",
+    "due_date": "2026-12-13",
+    "priority": "low",
+    "status": "completed"
+  },
+  {
+    "id": "t24",
+    "title": "Compare TCP and UDP",
+    "subject_id": "net",
+    "description": "Prepare a comparison of transport protocols and their applications.",
+    "due_date": "2026-12-18",
+    "priority": "medium",
+    "status": "todo"
+  },
+  {
+    "id": "t25",
+    "title": "Prepare software testing plan",
+    "subject_id": "se",
+    "description": "Write test cases for the main project features and user scenarios.",
+    "due_date": "2026-12-24",
+    "priority": "medium",
+    "status": "todo"
+  },
+  {
+    "id": "t26",
+    "title": "Solve recursion exercises",
+    "subject_id": "algo",
+    "description": "Practice recursive functions and identify base cases.",
+    "due_date": "2026-12-09",
+    "priority": "low",
+    "status": "completed"
+  },
+  {
+    "id": "t27",
+    "title": "Create SQL views",
+    "subject_id": "db",
+    "description": "Practice creating and querying database views.",
+    "due_date": "2026-12-14",
+    "priority": "low",
+    "status": "completed"
+  },
+  {
+    "id": "t28",
+    "title": "Review file systems",
+    "subject_id": "os",
+    "description": "Study file allocation methods and directory structures.",
+    "due_date": "2026-12-25",
+    "priority": "medium",
+    "status": "todo"
+  },
+  {
+    "id": "t29",
+    "title": "Study network security",
+    "subject_id": "net",
+    "description": "Review firewalls, encryption, authentication and secure protocols.",
+    "due_date": "2026-12-28",
+    "priority": "medium",
+    "status": "todo"
+  },
+  {
+    "id": "t30",
+    "title": "Prepare project presentation",
+    "subject_id": "se",
+    "description": "Create presentation slides explaining the project objectives, features and results.",
+    "due_date": "2026-12-20",
+    "priority": "high",
+    "status": "in_progress"
+  }
+]

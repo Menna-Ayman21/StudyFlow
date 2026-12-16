@@ -1,0 +1,20 @@
+<div class="sectionhead">
+    <div>
+        <h1 data-ar="مؤقت التركيز">Focus Timer</h1>
+        <span class="muted" data-ar="خصص وقتاً للتركيز.">Make time for deep work.</span>
+    </div>
+</div>
+<article class="timer">
+    <div class="toolbar" style="justify-content: center">
+        <button data-mode="focus" data-ar="تركيز">Focus</button>
+        <button data-mode="short" data-ar="راحة قصيرة">Short break</button>
+        <button data-mode="long" data-ar="راحة طويلة">Long break</button>
+    </div>
+    <div class="clock" id="clock"></div>
+    <div class="actions" style="justify-content: center">
+        <button class="button" id="start"></button>
+        <button id="reset" data-ar="إعادة ضبط">Reset</button>
+    </div>
+    <label data-ar="المدة بالدقائق">Duration (minutes)</label>
+    <input id="duration" style="max-width: 120px" type="number" min="1" max="180" />
+</article>

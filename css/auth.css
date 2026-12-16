@@ -1,0 +1,27 @@
+body.auth {
+    display: grid;
+    place-items: center;
+    min-height: 100vh;
+    padding: 20px;
+}
+.auth article {
+    width: min(400px, 100%);
+}
+.auth .brand {
+    display: block;
+    text-align: center;
+    margin-bottom: 20px;
+}
+.tabs {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 8px;
+}
+.auth form .button {
+    width: 100%;
+    margin-top: 12px;
+}
+#error {
+    min-height: 1.5em;
+    margin: 10px 0 0;
+}

@@ -1,0 +1,122 @@
+[
+  {
+    "id": "n1",
+    "title": "PHP reminders",
+    "subject_id": "web",
+    "content": "Use json_decode to read data and json_encode to save it.",
+    "color": "#6366f1",
+    "pinned": "1"
+  },
+  {
+    "id": "n2",
+    "title": "Sorting Algorithms",
+    "subject_id": "algo",
+    "content": "Review Bubble Sort, Merge Sort and Quick Sort. Compare their time and space complexity.",
+    "color": "#f59e0b",
+    "pinned": "1"
+  },
+  {
+    "id": "n3",
+    "title": "SQL Commands",
+    "subject_id": "db",
+    "content": "Practice SELECT, INSERT, UPDATE and DELETE statements. Review WHERE and ORDER BY clauses.",
+    "color": "#10b981",
+    "pinned": "1"
+  },
+  {
+    "id": "n4",
+    "title": "CSS Flexbox",
+    "subject_id": "web",
+    "content": "Remember justify-content, align-items, flex-direction and gap when creating responsive layouts.",
+    "color": "#3b82f6",
+    "pinned": "0"
+  },
+  {
+    "id": "n5",
+    "title": "Process Scheduling",
+    "subject_id": "os",
+    "content": "Study FCFS, SJF, Priority Scheduling and Round Robin. Practice calculating waiting and turnaround times.",
+    "color": "#ec4899",
+    "pinned": "0"
+  },
+  {
+    "id": "n6",
+    "title": "OSI Model",
+    "subject_id": "net",
+    "content": "Memorize the seven OSI layers and understand the function of each layer.",
+    "color": "#8b5cf6",
+    "pinned": "1"
+  },
+  {
+    "id": "n7",
+    "title": "Software Development Life Cycle",
+    "subject_id": "se",
+    "content": "Review planning, analysis, design, implementation, testing, deployment and maintenance.",
+    "color": "#14b8a6",
+    "pinned": "0"
+  },
+  {
+    "id": "n8",
+    "title": "Big O Notation",
+    "subject_id": "algo",
+    "content": "Understand O(1), O(log n), O(n), O(n log n) and O(n^2). Solve complexity analysis exercises.",
+    "color": "#f97316",
+    "pinned": "1"
+  },
+  {
+    "id": "n9",
+    "title": "Database Normalization",
+    "subject_id": "db",
+    "content": "Review 1NF, 2NF and 3NF. Understand functional dependencies and how to reduce data redundancy.",
+    "color": "#22c55e",
+    "pinned": "0"
+  },
+  {
+    "id": "n10",
+    "title": "JavaScript DOM",
+    "subject_id": "web",
+    "content": "Practice querySelector, addEventListener, createElement and classList. Review form validation.",
+    "color": "#eab308",
+    "pinned": "0"
+  },
+  {
+    "id": "n11",
+    "title": "Memory Management",
+    "subject_id": "os",
+    "content": "Study paging, segmentation, virtual memory and page replacement algorithms.",
+    "color": "#ef4444",
+    "pinned": "0"
+  },
+  {
+    "id": "n12",
+    "title": "TCP vs UDP",
+    "subject_id": "net",
+    "content": "TCP provides reliable and ordered delivery. UDP has lower overhead but does not guarantee delivery.",
+    "color": "#06b6d4",
+    "pinned": "0"
+  },
+  {
+    "id": "n13",
+    "title": "Agile and Scrum",
+    "subject_id": "se",
+    "content": "Understand sprint planning, daily standups, product backlog, sprint reviews and retrospectives.",
+    "color": "#a855f7",
+    "pinned": "0"
+  },
+  {
+    "id": "n14",
+    "title": "Graph Traversal",
+    "subject_id": "algo",
+    "content": "Practice BFS using a queue and DFS using a stack or recursion. Review graph representations.",
+    "color": "#6366f1",
+    "pinned": "0"
+  },
+  {
+    "id": "n15",
+    "title": "CRUD Project Checklist",
+    "subject_id": "web",
+    "content": "Implement Create, Read, Update and Delete operations using PHP and JSON files. Test validation, error handling and responsive design.",
+    "color": "#10b981",
+    "pinned": "1"
+  }
+]

@@ -1,0 +1,56 @@
+[
+  {
+    "id": "web",
+    "name": "Web Development",
+    "code": "CS301",
+    "instructor": "Dr. Ahmed",
+    "credit_hours": "3",
+    "color": "#6366f1",
+    "description": "HTML, CSS, JavaScript and PHP"
+  },
+  {
+    "id": "algo",
+    "name": "Algorithms",
+    "code": "CS302",
+    "instructor": "Dr. Sara",
+    "credit_hours": "3",
+    "color": "#10b981",
+    "description": "Problem solving and data structures"
+  },
+  {
+    "id": "db",
+    "name": "Database Systems",
+    "code": "CS303",
+    "instructor": "Dr. Mohamed",
+    "credit_hours": "3",
+    "color": "#f59e0b",
+    "description": "Relational databases, SQL queries, ER diagrams, normalization and database management."
+  },
+  {
+    "id": "os",
+    "name": "Operating Systems",
+    "code": "CS304",
+    "instructor": "Dr. Mahmoud",
+    "credit_hours": "3",
+    "color": "#ec4899",
+    "description": "Process management, CPU scheduling, memory management, file systems and concurrency."
+  },
+  {
+    "id": "net",
+    "name": "Computer Networks",
+    "code": "CS305",
+    "instructor": "Dr. Mostafa",
+    "credit_hours": "3",
+    "color": "#3b82f6",
+    "description": "Network architecture, OSI model, TCP/IP protocols, IP addressing and network security."
+  },
+  {
+    "id": "se",
+    "name": "Software Engineering",
+    "code": "CS306",
+    "instructor": "Dr. Mariam",
+    "credit_hours": "3",
+    "color": "#8b5cf6",
+    "description": "Software development life cycle, requirements analysis, UML diagrams, Agile methodologies and software testing."
+  }
+]

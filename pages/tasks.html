@@ -1,0 +1,35 @@
+<div class="sectionhead">
+    <div>
+        <h1 data-ar="المهام">Tasks</h1>
+        <span class="muted" data-ar="نظّم وأدر مساحة دراستك.">Manage and organize your workspace.</span>
+    </div>
+    <button class="button" data-add="tasks" data-ar="＋ إضافة جديد">＋ Add new</button>
+</div>
+
+<div class="toolbar">
+    <input id="search" placeholder="Search..." />
+    <select id="filter"><option value="" data-ar="الكل">All</option></select>
+    <select id="sort">
+        <option value="default" data-ar="افتراضي">Default</option>
+        <option value="name" data-ar="الاسم">Name</option>
+        <option value="date" data-ar="التاريخ">Date</option>
+    </select>
+    <button id="board"></button>
+</div>
+
+<div id="results"></div>
+
+<!-- شكل الكارت الواحد -->
+<template id="card">
+    <article class="item">
+        <small data-f="subject"></small>
+        <h3 data-f="title"></h3>
+        <p><span class="pill" data-f="status"></span> <span class="pill" data-f="priority"></span></p>
+        <small data-f="date"></small>
+        <p class="muted" data-f="description"></p>
+        <div class="actions">
+            <button data-edit data-ar="تعديل">Edit</button>
+            <button class="danger" data-delete data-ar="حذف">Delete</button>
+        </div>
+    </article>
+</template>

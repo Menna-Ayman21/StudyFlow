@@ -1,0 +1,48 @@
+<div class="sectionhead">
+    <div>
+        <h1 data-ar="لوحة التحكم">Dashboard</h1>
+        <span class="muted" id="date"></span>
+    </div>
+    <button class="button" data-add="tasks" data-ar="＋ إضافة جديد">＋ Add new</button>
+</div>
+<div class="welcome">
+    <h1><span data-ar="مرحباً">Hello</span>, <span id="studentName"></span>!</h1>
+    <p data-ar="خطوات صغيرة اليوم، إنجازات كبيرة غداً.">Small steps today, big achievements tomorrow.</p>
+</div>
+<div class="grid stats">
+    <article class="stat"><small data-ar="المواد">Subjects</small><strong id="countSubjects"></strong></article>
+    <article class="stat"><small data-ar="المهام المفتوحة">Open tasks</small><strong id="countTasks"></strong></article>
+    <article class="stat"><small data-ar="الامتحانات القادمة">Upcoming exams</small><strong id="countExams"></strong></article>
+    <article class="stat"><small data-ar="الإنجاز">Completion</small><strong id="completion"></strong></article>
+</div>
+<div class="split">
+    <article>
+        <h2 data-ar="تقدم المواد">Subject progress</h2>
+        <div id="subjectProgress"></div>
+    </article>
+    <article>
+        <h2 data-ar="مؤقت التركيز">Focus Timer</h2>
+        <div class="clock" id="dashClock" style="font-size: 48px"></div>
+        <button class="button" data-go="focus" data-ar="ابدأ التركيز">Start focusing</button>
+    </article>
+</div>
+<div class="split">
+    <article>
+        <h2 data-ar="مهام اليوم">Today’s tasks</h2>
+        <div id="todayTasks"></div>
+    </article>
+    <article>
+        <h2 data-ar="الامتحانات القادمة">Upcoming exams</h2>
+        <div id="nextExams"></div>
+    </article>
+</div>
+
+<template id="subjectRow">
+    <div class="row">
+        <div style="flex: 1">
+            <strong></strong>
+            <div class="progress"><span></span></div>
+        </div>
+        <b></b>
+    </div>
+</template>
